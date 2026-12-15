@@ -1,0 +1,54 @@
+{
+  "initial_tension": 15,
+  "tiers": [
+    {
+      "level": 1,
+      "name": "Peacetime Air Policing",
+      "min_tension": 0,
+      "max_tension": 19,
+      "max_allowed_roe": "HoldVidRequired",
+      "description": "Strict identification required before weapons release. Dark probes test radar posture."
+    },
+    {
+      "level": 2,
+      "name": "Grey-Zone Probes",
+      "min_tension": 20,
+      "max_tension": 39,
+      "max_allowed_roe": "WeaponsTight",
+      "description": "Unarmed drones and border feints probe response times near civil corridors."
+    },
+    {
+      "level": 3,
+      "name": "Limited Clash",
+      "min_tension": 40,
+      "max_tension": 59,
+      "max_allowed_roe": "WeaponsTight",
+      "description": "Armed cruise missiles and localized probing raids test your IADS."
+    },
+    {
+      "level": 4,
+      "name": "Regional Conflict",
+      "min_tension": 60,
+      "max_tension": 79,
+      "max_allowed_roe": "WeaponsFree",
+      "description": "Coordinated SEAD + Cruise Missile strike packages target active radars and HVAs."
+    },
+    {
+      "level": 5,
+      "name": "Full Saturation War",
+      "min_tension": 80,
+      "max_tension": 100,
+      "max_allowed_roe": "WeaponsFree",
+      "description": "All-out multi-axis raids. Civil corridors close; full WEAPONS FREE authorized."
+    }
+  ],
+  "deltas": {
+    "civilian_casualty": 35,
+    "cross_border_fire": 12,
+    "unverified_fire": 10,
+    "premature_weapons_free": 8,
+    "deterrence_turnback": -4,
+    "clean_intercept_no_civil_incident": -2,
+    "clean_mission_bonus": -8
+  }
+}

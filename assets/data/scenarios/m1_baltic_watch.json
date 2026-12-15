@@ -1,0 +1,174 @@
+{
+  "id": "m1_baltic_watch",
+  "title": "Mission 1: Baltic Watch",
+  "theater_id": "baltic_shield",
+  "briefing": "Protect Liepaja Port, Siauliai Airbase, and Riga C2 Hub while maintaining strict civilian air safety along Baltic airways. Manage radar emissions (EMCON) to survive SEAD probing without escalating into full war.",
+  "duration_s": 360.0,
+  "initial_tension": 18,
+  "initial_roe": "WeaponsTight",
+  "player_units": [
+    {
+      "instance_id": "SAM_LIEPAJA",
+      "unit_id": "unit_long_sam",
+      "callsign": "PATRIOT-1 (Liepaja)",
+      "pos": [254.0, 224.0],
+      "emcon": "AutoBlink",
+      "doctrine": "ShootLookShoot",
+      "ignore_drones": true
+    },
+    {
+      "instance_id": "RDR_KURZEME",
+      "unit_id": "unit_mobile_radar",
+      "callsign": "SENTINEL-1 (Kurzeme)",
+      "pos": [288.0, 265.0],
+      "emcon": "Active",
+      "doctrine": "HoldFire",
+      "ignore_drones": false
+    },
+    {
+      "instance_id": "SHORAD_LIEPAJA",
+      "unit_id": "unit_shorad",
+      "callsign": "GEPARD-1 (Port Guard)",
+      "pos": [244.0, 221.0],
+      "emcon": "AutoBlink",
+      "doctrine": "ShootLookShoot",
+      "ignore_drones": false
+    },
+    {
+      "instance_id": "SHORAD_RIGA",
+      "unit_id": "unit_shorad",
+      "callsign": "GEPARD-2 (Riga C2)",
+      "pos": [418.0, 266.0],
+      "emcon": "AutoBlink",
+      "doctrine": "ShootLookShoot",
+      "ignore_drones": false
+    }
+  ],
+  "civilian_schedule": [
+    {
+      "spawn_time_s": 3.0,
+      "airway_id": "AWY_L980",
+      "callsign": "SAS-412",
+      "reverse": false,
+      "squawk_valid": true
+    },
+    {
+      "spawn_time_s": 40.0,
+      "airway_id": "AWY_N858",
+      "callsign": "FIN-704",
+      "reverse": false,
+      "squawk_valid": true
+    },
+    {
+      "spawn_time_s": 95.0,
+      "airway_id": "AWY_L980",
+      "callsign": "BTI-219",
+      "reverse": true,
+      "squawk_valid": true
+    },
+    {
+      "spawn_time_s": 165.0,
+      "airway_id": "AWY_N858",
+      "callsign": "LOT-508",
+      "reverse": true,
+      "squawk_valid": true
+    }
+  ],
+  "waves": [
+    {
+      "id": "wave_1_probe",
+      "name": "Wave 1: Grey-Zone Drone Probe",
+      "trigger_time_s": 12.0,
+      "min_tension": 0,
+      "groups": [
+        {
+          "unit_id": "track_recon_drone",
+          "count": 3,
+          "spawn_pos": [155.0, 195.0],
+          "target_hva_id": "HVA_LIEPAJA",
+          "alt_band": "Low",
+          "spread_km": 12.0,
+          "turns_back_on_lock": true
+        }
+      ]
+    },
+    {
+      "id": "wave_2_cruise",
+      "name": "Wave 2: Low-Alt Cruise Missiles",
+      "trigger_time_s": 75.0,
+      "min_tension": 0,
+      "groups": [
+        {
+          "unit_id": "track_cruise_missile",
+          "count": 2,
+          "spawn_pos": [125.0, 235.0],
+          "target_hva_id": "HVA_LIEPAJA",
+          "alt_band": "Low",
+          "spread_km": 10.0,
+          "turns_back_on_lock": false
+        },
+        {
+          "unit_id": "track_recon_drone",
+          "count": 2,
+          "spawn_pos": [140.0, 255.0],
+          "target_hva_id": "HVA_LIEPAJA",
+          "alt_band": "Low",
+          "spread_km": 14.0,
+          "turns_back_on_lock": false
+        }
+      ]
+    },
+    {
+      "id": "wave_3_sead_raid",
+      "name": "Wave 3: Combined SEAD & Cruise Raid",
+      "trigger_time_s": 150.0,
+      "min_tension": 0,
+      "groups": [
+        {
+          "unit_id": "track_sead_striker",
+          "count": 2,
+          "spawn_pos": [115.0, 120.0],
+          "target_hva_id": "HVA_LIEPAJA",
+          "alt_band": "High",
+          "spread_km": 18.0,
+          "turns_back_on_lock": false
+        },
+        {
+          "unit_id": "track_cruise_missile",
+          "count": 3,
+          "spawn_pos": [160.0, 310.0],
+          "target_hva_id": "HVA_RIGA",
+          "alt_band": "Low",
+          "spread_km": 15.0,
+          "turns_back_on_lock": false
+        }
+      ]
+    },
+    {
+      "id": "wave_4_escalated_surge",
+      "name": "Wave 4: Escalated Saturation Surge",
+      "trigger_time_s": 240.0,
+      "min_tension": 40,
+      "groups": [
+        {
+          "unit_id": "track_sead_striker",
+          "count": 2,
+          "spawn_pos": [110.0, 160.0],
+          "target_hva_id": "HVA_SIAULIAI",
+          "alt_band": "High",
+          "spread_km": 20.0,
+          "turns_back_on_lock": false
+        },
+        {
+          "unit_id": "track_cruise_missile",
+          "count": 4,
+          "spawn_pos": [145.0, 290.0],
+          "target_hva_id": "HVA_RIGA",
+          "alt_band": "Low",
+          "spread_km": 22.0,
+          "turns_back_on_lock": false
+        }
+      ]
+    }
+  ]
+}

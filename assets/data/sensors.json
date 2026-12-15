@@ -1,0 +1,54 @@
+[
+  {
+    "id": "radar_sentinel_long",
+    "name": "AN/MPQ-65 Search & Track Radar",
+    "plain_label": "Long-Range Air Search Radar",
+    "max_range_km": 175.0,
+    "low_band_range_km": 55.0,
+    "med_band_range_km": 150.0,
+    "high_band_range_km": 175.0,
+    "rf_emit_power": 1.0,
+    "esm_detectable_km": 220.0,
+    "eccm_resistance": 0.8,
+    "is_passive": false
+  },
+  {
+    "id": "radar_sam_fcr",
+    "name": "Patriot MPQ-65A Engagement Radar",
+    "plain_label": "SAM Fire-Control Radar",
+    "max_range_km": 140.0,
+    "low_band_range_km": 42.0,
+    "med_band_range_km": 125.0,
+    "high_band_range_km": 140.0,
+    "rf_emit_power": 0.95,
+    "esm_detectable_km": 200.0,
+    "eccm_resistance": 0.85,
+    "is_passive": false
+  },
+  {
+    "id": "radar_shorad",
+    "name": "Gepard / Sentinel Point-Defense Radar",
+    "plain_label": "Short-Range Point-Defense Radar",
+    "max_range_km": 38.0,
+    "low_band_range_km": 32.0,
+    "med_band_range_km": 38.0,
+    "high_band_range_km": 25.0,
+    "rf_emit_power": 0.35,
+    "esm_detectable_km": 75.0,
+    "eccm_resistance": 0.65,
+    "is_passive": false
+  },
+  {
+    "id": "esm_passive_rwr",
+    "name": "Passive ESM / RWR Receiver",
+    "plain_label": "Passive Radio Warning Sensor",
+    "max_range_km": 240.0,
+    "low_band_range_km": 160.0,
+    "med_band_range_km": 240.0,
+    "high_band_range_km": 240.0,
+    "rf_emit_power": 0.0,
+    "esm_detectable_km": 0.0,
+    "eccm_resistance": 1.0,
+    "is_passive": true
+  }
+]

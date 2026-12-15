@@ -1,0 +1,24 @@
+[package]
+name = "air_command_app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+air_command_data = { path = "../data" }
+air_command_sim = { path = "../sim" }
+bevy = { version = "0.15", default-features = false, features = [
+    "bevy_asset",
+    "bevy_core_pipeline",
+    "bevy_gizmos",
+    "bevy_render",
+    "bevy_sprite",
+    "bevy_text",
+    "bevy_ui",
+    "bevy_winit",
+    "multi_threaded",
+    "tonemapping_luts",
+    "wayland",
+    "x11",
+    "default_font",
+] }
+bevy_egui = "0.31"
